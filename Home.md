@@ -1,1 +1,1 @@
-Welcome to the Code_2_SP18 wiki!
+Assignments are in the links on the right. The content of this wiki is crossposted from our class Canvas page.
