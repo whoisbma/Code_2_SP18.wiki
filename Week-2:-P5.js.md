@@ -18,7 +18,7 @@
 
 The reading for this week is pretty much all technical reading, so no discussion board for this week. But make use of the help board.
 
-Read every one of these and dig into the p5.js documentation as you work on translating your Pong game to Javascript.
+Read every one of these and dig into the p5.js documentation ([https://p5js.org/reference/](https://p5js.org/reference/)) and examples ([https://p5js.org/examples/](https://p5js.org/examples/)) as you work on translating your Pong game to Javascript.
 
 ## Terminal Resources
 
