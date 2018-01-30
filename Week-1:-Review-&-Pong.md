@@ -5,7 +5,7 @@
 - Pong decomposition
 - Git, Github, canvas
 
-## Readings:
+## Readings
 
 Charles Petzhold, CODE, Chapters 1-3 and 6-9.
 
