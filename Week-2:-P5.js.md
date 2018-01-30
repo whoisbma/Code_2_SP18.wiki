@@ -26,6 +26,10 @@ If you weren't using Terminal or the command line in Code 1, its time to dive in
 
 Also for Windows, this is a Unix terminal emulator: [http://cmder.net/](http://cmder.net/) Otherwise you'll be using CMD [http://dosprompt.info/](http://dosprompt.info/) and Powershell [https://www.infoworld.com/article/3126427/microsoft-windows/go-pro-the-power-users-guide-to-powershell.html](https://www.infoworld.com/article/3126427/microsoft-windows/go-pro-the-power-users-guide-to-powershell.html) (and maybe Git Bash [https://git-scm.com/downloads](https://git-scm.com/downloads)).
 
+## Example Code
+
+The readings should be more than enough reference, but I made a couple of quick conversions of some of Week 1's examples here: [https://github.com/whoisbma/Code_2_SP18/tree/master/week-02](https://github.com/whoisbma/Code_2_SP18/tree/master/week-02)
+
 ## Homework
 
 - Get set on Github if you're not already (I'm sending an announcement about this)
