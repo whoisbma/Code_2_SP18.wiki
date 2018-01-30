@@ -1,4 +1,4 @@
-### Topics Covered
+## Topics Covered
 
 - Pong review
 - Websites, browsers, the internet
@@ -6,7 +6,7 @@
 - Structure of HTML, basic Javascript in browser console
 - Simple P5.js sketch
 
-### Reading
+## Reading
 
 - [http://eloquentjavascript.net/01_values.html](http://eloquentjavascript.net/01_values.html)
 - [http://eloquentjavascript.net/02_program_structure.html](http://eloquentjavascript.net/02_program_structure.html)
@@ -20,13 +20,13 @@ The reading for this week is pretty much all technical reading, so no discussion
 
 Read every one of these and dig into the p5.js documentation as you work on translating your Pong game to Javascript.
 
-### Terminal Resources
+## Terminal Resources
 
 If you weren't using Terminal or the command line in Code 1, its time to dive in. Using the command line is an essential aspect of programming and gives you a ton of power to use your computer in more effective ways. Do this and you will be a Terminal whiz: [https://learnpythonthehardway.org/book/appendixa.html](https://learnpythonthehardway.org/book/appendixa.html)
 
 Also for Windows, this is a Unix terminal emulator: [http://cmder.net/](http://cmder.net/) Otherwise you'll be using CMD [http://dosprompt.info/](http://dosprompt.info/) and Powershell [https://www.infoworld.com/article/3126427/microsoft-windows/go-pro-the-power-users-guide-to-powershell.html](https://www.infoworld.com/article/3126427/microsoft-windows/go-pro-the-power-users-guide-to-powershell.html) (and maybe Git Bash [https://git-scm.com/downloads](https://git-scm.com/downloads)).
 
-Homework
+## Homework
 
 - Get set on Github if you're not already (I'm sending an announcement about this)
 - Fix bugs in your Pong code (also translate your code to use objects if you weren't already)
