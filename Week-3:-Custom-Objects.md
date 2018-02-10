@@ -108,7 +108,7 @@ The update() function of my example collider makes it oscillate up and down on t
 
 The display() function oscillates a color change and draws a rectangle.
 
-``
+```
   this.display = function() {
     fill(color(map(sin(this.angle), -1, 1, 0, 255), map(cos(this.angle), -1, 1, 0, 255), 1));
     rect(this.pos.x, this.pos.y, this.width, this.height);
