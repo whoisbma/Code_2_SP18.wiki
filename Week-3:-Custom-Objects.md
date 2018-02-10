@@ -92,7 +92,7 @@ this.collided = function(other) {
   }
 ```
 
-It sets the new angle and velocity vector of the ball based on calculating the ball's distance from the center of the paddle, and also plays the bouncing sound effect.
+It sets the new angle and velocity vector of the ball based on calculating the ball's distance from the center of the paddle, increases the speed of the ball, and also plays the bouncing sound effect.
 
 Finally let's look at the Collider object that you'll be replacing. It has a number of fields - pos for position, speed, angle, vel, width, and height. It also has an update(), display(), and collided() functions.
 
