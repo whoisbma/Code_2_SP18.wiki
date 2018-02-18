@@ -3,11 +3,11 @@
 * Set up a repo for Github Pages and get all your previous sketches online - Follow the instructions [here](https://pages.github.com/) and if you have issues linking your sketches and the HTML post in the class help board. (By the way, everyone is doing a great job of using it so far, keep it up.) Your github page should be structured something like [this](http://whoisbma.github.io/Code_2_SP18/) - this page displays all the p5 examples posted to the class github. Feel free to have fun with it and learn a little more about HTML and CSS. Google around and you'll find lots of resources, or again ask in the board.
 * Submit modified Pong code with scene management state machine - Your code should do a few things:
   * Study the example code and explanation [here](https://github.com/whoisbma/Code_2_SP18/tree/43b318f2fa3e3db291f02ca9df5696114ca7aeb7/week-04/w4_02_scene_manager) and playable [here](http://whoisbma.github.io/Code_2_SP18/week-04/w4_02_scene_manager/) 
- * Build on top of the Pong example using all the colliders [here](https://github.com/whoisbma/Code_2_SP18/tree/43b318f2fa3e3db291f02ca9df5696114ca7aeb7/week-04/w4_01_pong_with_all_colliders) and playable [here](http://whoisbma.github.io/Code_2_SP18/week-04/w4_01_pong_with_all_colliders/) (note that currently colliders are spawned randomly by pressing the space key)
- * Fix your own collider to work with the existing scene if its not working already.
- * Use scene management state machine logic to structure a coherent group of levels in your Pong mod with a start and finish and appropriate transitions between states.
- * Each level should use its own collider (from your classmates or create different versions of your own).
- * Each level should have its own transition logic (based on score? time? or what?) Sketch out your transition logic before you get started.
+  * Build on top of the Pong example using all the colliders [here](https://github.com/whoisbma/Code_2_SP18/tree/43b318f2fa3e3db291f02ca9df5696114ca7aeb7/week-04/w4_01_pong_with_all_colliders) and playable [here](http://whoisbma.github.io/Code_2_SP18/week-04/w4_01_pong_with_all_colliders/) (note that currently colliders are spawned randomly by pressing the space key)
+  * Fix your own collider to work with the existing scene if its not working already.
+  * Use scene management state machine logic to structure a coherent group of levels in your Pong mod with a start and finish and appropriate transitions between states.
+  * Each level should use its own collider (from your classmates or create different versions of your own).
+  * Each level should have its own transition logic (based on score? time? or what?) Sketch out your transition logic before you get started.
 
 ### Scene Manager State Machine:
 
