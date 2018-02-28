@@ -25,3 +25,31 @@ The examples are running on my github.io page -
 * [http://eloquentjavascript.net/01_values.html](http://eloquentjavascript.net/01_values.html) (basic javascript review, outside of the bounds of p5)
 
 * [http://eloquentjavascript.net/02_program_structure.html](http://eloquentjavascript.net/02_program_structure.html)
+
+### Scene Data / Choose Your Own Adventure Sample Code Overview
+
+First notice the "scenes.json" file in the directory. Look at it closely. It's comprised of an array with 5 objects in it, that follow the data model of:
+
+```
+{
+  sceneText: 'text explaining the scene to the user',
+  options: [] // an array containing the text of all the possible options
+  nextScenes: [] // an array of numbers that corresponds to the array of options and point to another scene
+}
+```
+
+The program creates a variable to store the scene data that gets loaded in the preload() function, `sceneData`, a number to represent the current scene, and an array that will contain a collection of Scene objects, `scenes`.
+
+Notice that the Scene object is differentiated from the raw JSON scene object by containing a display function. It also has constructor arguments to fill the values from the JSON object. When `CreateScenesFromData()` is called, it loops through all the JSON data and creates corresponding `Scene` objects, which get added to the `scenes` array:
+
+```
+function CreateScenesFromData(data) {
+  for (var i = 0; i < data.length; i++) {
+    scenes.push(new Scene(data[i].sceneText, data[i].options, data[i].nextScenes));
+  }
+}
+```
+
+The `draw` loop displays the Scene object contained at the array index corresponding to `currentScene` by calling its `display()` function. 
+
+Finally, the `keyPressed()` function looks for numbers being pressed on the keyboard. If the number pressed corresponds to a current scene option, the current scene is changed to its `nextScenes` target.
