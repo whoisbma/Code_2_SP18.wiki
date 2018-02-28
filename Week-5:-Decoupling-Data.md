@@ -18,10 +18,10 @@ The examples are running on my github.io page -
 
 ### Reading / Watching
 
-[https://www.digitalocean.com/community/tutorials/an-introduction-to-json](https://www.digitalocean.com/community/tutorials/an-introduction-to-json) 
+* [https://www.digitalocean.com/community/tutorials/an-introduction-to-json](https://www.digitalocean.com/community/tutorials/an-introduction-to-json) 
 
-[https://www.youtube.com/watch?v=_NFkzw6oFtQ](https://www.youtube.com/watch?v=_NFkzw6oFtQ) 
+* [https://www.youtube.com/watch?v=_NFkzw6oFtQ](https://www.youtube.com/watch?v=_NFkzw6oFtQ) 
  
-[http://eloquentjavascript.net/01_values.html](http://eloquentjavascript.net/01_values.html) (basic javascript review, outside of the bounds of p5)
+* [http://eloquentjavascript.net/01_values.html](http://eloquentjavascript.net/01_values.html) (basic javascript review, outside of the bounds of p5)
 
-[http://eloquentjavascript.net/02_program_structure.html](http://eloquentjavascript.net/02_program_structure.html)
+* [http://eloquentjavascript.net/02_program_structure.html](http://eloquentjavascript.net/02_program_structure.html)
