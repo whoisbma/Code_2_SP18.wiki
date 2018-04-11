@@ -22,7 +22,7 @@ Build on your practice with APIs from last week using the P5.js DOM interface to
 
 Check out the example I wrote here: [https://whoisbma.github.io/Code_2_SP18/week-08/w8_01_p5_dom/](https://whoisbma.github.io/Code_2_SP18/week-08/w8_01_p5_dom/)
 
-Code here: [https://github.com/whoisbma/Code_2_SP18/tree/master/week-08/w8_01_p5_dom](https://github.com/whoisbma/Code_2_SP18/tree/master/week-08/w8_01_p5_dom)
+Code here: [https://github.com/whoisbma/Code_2_SP18/tree/master/week-09/w9_01_p5_dom](https://github.com/whoisbma/Code_2_SP18/tree/master/week-09/w9_01_p5_dom)
 
 Make sure you're understanding the way callbacks work in this code. Each function that takes time to complete, like requesting data from an API, has a callback. Also, anything that has an event listener has a callback. These callbacks are functions that get called whenever what it's waiting for (for data to be received from a API, or a button to be pressed, for example) - and in them, we can process the results of the event.
 
