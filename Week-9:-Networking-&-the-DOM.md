@@ -1,10 +1,11 @@
-APIs/Networking Reading:
+APIs/Networking Stuff:
 
 * [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview) vs. [HTTPS](https://en.wikipedia.org/wiki/HTTPS)
 * [Mixed Content](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content) - the problem most of you were having with your API homework
 * Sniffing traffic, network security, [Wireshark](https://www.wireshark.org/) - do [this](https://motherboard.vice.com/en_us/article/jpgmxp/how-to-go-from-0-to-sniffing-packets-in-10-minutes) to get started with Wireshark
 * REST APIs, what, why, how? - read [this](https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/) for a quick intro.
 * Authentication - [API keys](https://en.wikipedia.org/wiki/Application_programming_interface_key), [OAuth](https://blog.varonis.com/introduction-to-oauth/)
+* [JSONViewer for Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh?hl=en-US) - make sure to get it or something like it installed, its critical for checking out API-served JSON data.
 
 ### Fundamental Javascript reading: 
 
