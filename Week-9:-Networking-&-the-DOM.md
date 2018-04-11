@@ -20,7 +20,7 @@ APIs/Networking Stuff:
 
 Build on your practice with APIs from last week using the P5.js DOM interface to create elements directly on the page. Try a new API and do something more than just generating image elements (especially as that's what most of you did on the Giphy assignment).
 
-Check out the example I wrote here: [https://whoisbma.github.io/Code_2_SP18/week-08/w8_01_p5_dom/](https://whoisbma.github.io/Code_2_SP18/week-08/w8_01_p5_dom/)
+Check out the example I wrote here: [https://whoisbma.github.io/Code_2_SP18/week-09/w9_01_p5_dom/](https://whoisbma.github.io/Code_2_SP18/week-09/w9_01_p5_dom/)
 
 Code here: [https://github.com/whoisbma/Code_2_SP18/tree/master/week-09/w9_01_p5_dom](https://github.com/whoisbma/Code_2_SP18/tree/master/week-09/w9_01_p5_dom)
 
