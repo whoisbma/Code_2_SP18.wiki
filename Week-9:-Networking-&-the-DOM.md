@@ -19,3 +19,5 @@ APIs/Networking Reading:
 Build on your practice with APIs from last week using the P5.js DOM interface to create elements directly on the page. Try a new API and do something more than just generating image elements (especially as that's what most of you did on the Giphy assignment).
 
 If you're already feeling comfortable or confident with P5.js, do it with Javascript only, no P5.js, or affect both a canvas and the DOM.
+
+Try using a different public API, like the ones found at [https://github.com/toddmotto/public-apis](https://github.com/toddmotto/public-apis)
