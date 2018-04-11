@@ -33,7 +33,7 @@ function onGotDoggo(data) {
 }
 ```
 
-This function is called when `loadJSON()` has completed. It has a `data` argument that lets us access the JSON data it received. Find where it's assigned to the loadJSON function in line 58.
+This function is called when `loadJSON()` has completed. It has a `data` argument that lets us access the JSON data it received. It's assigned to the loadJSON function below, which is itself the response to another callback:
 
 ```
 function onButtonPressed() {
