@@ -11,9 +11,10 @@ APIs/Networking Stuff:
 
 * [Event Listeners](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events) - if we're using the power that the browser and JS gives us, we don't need to think in terms of draw/update loops to interact over time. This is because the browser and JS think in terms of Event Listeners. You can tell browser elements to listen for changes over time and do something in response to a change. This is something that makes the web especially powerful for standard user interfaces - think about how much work goes into coding a button from scratch in Processing. In the web, all we need to do is create a <button> element in the DOM, attach a mouseClicked event listener and give it a callback function to execute when the event is triggered. Be sure to read the article above.
 
-### P5.js and the DOM videos:
+### P5.js and the DOM:
 
 * You guessed it, there's a great Dan Shiffman video series on the topic: [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+* Reference - [https://p5js.org/reference/#/libraries/p5.dom](https://p5js.org/reference/#/libraries/p5.dom)
 
 ### Homework
 
