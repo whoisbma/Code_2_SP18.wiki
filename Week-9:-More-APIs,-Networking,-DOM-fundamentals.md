@@ -1,0 +1,21 @@
+APIs/Networking Reading:
+
+* [HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview) vs. [HTTPS](https://en.wikipedia.org/wiki/HTTPS)
+* [Mixed Content](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content) - the problem most of you were having with your API homework
+* Sniffing traffic, network security, [Wireshark](https://www.wireshark.org/) - do [this](https://motherboard.vice.com/en_us/article/jpgmxp/how-to-go-from-0-to-sniffing-packets-in-10-minutes) to get started with Wireshark
+* REST APIs, what, why, how? - read [this](https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/) for a quick intro.
+* Authentication - [API keys](https://en.wikipedia.org/wiki/Application_programming_interface_key), [OAuth](https://blog.varonis.com/introduction-to-oauth/)
+
+### Fundamental Javascript reading: 
+
+* [Event Listeners](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events) - if we're using the power that the browser and JS gives us, we don't need to think in terms of draw/update loops to interact over time. This is because the browser and JS think in terms of Event Listeners. You can tell browser elements to listen for changes over time and do something in response to a change. This is something that makes the web especially powerful for standard user interfaces - think about how much work goes into coding a button from scratch in Processing. In the web, all we need to do is create a <button> element in the DOM, attach a mouseClicked event listener and give it a callback function to execute when the event is triggered. Be sure to read the article above.
+
+### P5.js and the DOM videos:
+
+* You guessed it, there's a great Dan Shiffman video series on the topic: [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+
+### Homework
+
+Build on your practice with APIs from last week using the P5.js DOM interface to create elements directly on the page. Try a new API and do something more than just generating image elements (especially as that's what most of you did on the Giphy assignment).
+
+If you're already feeling comfortable or confident with P5.js, do it with Javascript only, no P5.js, or affect both a canvas and the DOM.
