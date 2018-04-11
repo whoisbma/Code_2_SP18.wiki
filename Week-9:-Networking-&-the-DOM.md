@@ -41,7 +41,7 @@ function onButtonPressed() {
 }
 ``` 
 
-This function is called when a button press event is triggered. Notice we're not using an argument here - but technically we could access the data of the event. This callback is assigned in line 46: `buttonElement.mousePressed(onButtonPressed);
+This function is called when a button press event is triggered. Notice we're not using an argument here - but technically we could access the data of the event. This callback is assigned in line 46: `buttonElement.mousePressed(onButtonPressed);`
 
 If you're already feeling comfortable or confident with the DOM in P5.js because you've used it before, do it with Javascript only, no P5.js, or affect both a canvas and the DOM.
 
