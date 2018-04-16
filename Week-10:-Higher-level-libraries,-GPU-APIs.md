@@ -2,7 +2,9 @@ Some things to remember from this week:
 
 API stands for Application Programming Interface. When we normally talk about APIs like Giphy or Wordnik or WeatherUnderground in DT, we really mean Web APIs - that is, an API that we interface with through the internet, via the communication mechanism of the internet, HTTP requests. API in general is a pretty loose definition, and we can use it to describe any tools that a framework is giving us, though it becomes arguably a little too general. We could say: the P5.js API gives us drawing methods to work with a browser based canvas for example. Or, the Unity API lets us interact with GameObjects and other Unity-specific stuff. This is just like the NYTimes API lets us interact with the data that they are making available. 
 
-XMLHttpRequest is at the root level of what P5.js's `loadJson()` function does. From the mozilla docs - > "Use XMLHttpRequest (XHR) objects to interact with servers. You can retrieve data from a URL without having to do a full page refresh. This enables a Web page to update just part of a page without disrupting what the user is doing."
+XMLHttpRequest is at the root level of what P5.js's `loadJson()` function does. From the mozilla docs:
+
+> "Use XMLHttpRequest (XHR) objects to interact with servers. You can retrieve data from a URL without having to do a full page refresh. This enables a Web page to update just part of a page without disrupting what the user is doing."
 
 <-- this was a big deal when it first came out.t.
 
