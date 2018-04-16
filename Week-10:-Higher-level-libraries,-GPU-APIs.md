@@ -5,18 +5,12 @@ API stands for Application Programming Interface. When we normally talk about AP
 XMLHttpRequest is at the root level of what P5.js's `loadJson()` function does. 
 
 
-(more access to the base technology, maybe more flexible)
-(more specific uses, maybe easier to use)
-
-Lower abstraction ------------------------------------------------------------ Higher abstraction
-________________________________________________________________________________________________
-XMLHttpRequest --------------> p5js's loadJson()
-HTML canvas programming -----> p5js's drawing functions ---> p5Play's interaction with the canvas
-
-
-| Lower abstraction | - | Higher abstraction
-| _ | _ | _ |
-
+| lower abstraction                                       |                          | higher abstraction                      |
+|---------------------------------------------------------|--------------------------|-----------------------------------------|
+| more access to the base technology, maybe more flexible |                          | more specific uses, maybe easier to use |
+| XMLHttpRequest                                          | p5js's loadJson()        |                                         |
+| HTML createElement                                      | p5js's createElement()   |                                         |
+| HTML canvas programming                                 | p5js's drawing functions | p5Play's use of the canvas              |
 
 
 Reading: 
