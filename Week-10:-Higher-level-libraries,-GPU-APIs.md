@@ -1,12 +1,26 @@
-Some things to remember from this week: 
+Reading: 
+* http://worrydream.com/LadderOfAbstraction/ - comment on the board
+* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
+* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
+
+**Some review and other notes from this week: **
+
+### APIs
 
 API stands for Application Programming Interface. When we normally talk about APIs like Giphy or Wordnik or WeatherUnderground in DT, we really mean Web APIs - that is, an API that we interface with through the internet, via the communication mechanism of the internet, HTTP requests. API in general is a pretty loose definition, and we can use it to describe any tools that a framework is giving us, though it becomes arguably a little too general. We could say: the P5.js API gives us drawing methods to work with a browser based canvas for example. Or, the Unity API lets us interact with GameObjects and other Unity-specific stuff. This is just like the NYTimes API lets us interact with the data that they are making available. 
+
+### XMLHttpRequest
 
 XMLHttpRequest is at the root level of what P5.js's `loadJson()` function does. From the mozilla docs:
 
 > "Use XMLHttpRequest (XHR) objects to interact with servers. You can retrieve data from a URL without having to do a full page refresh. This enables a Web page to update just part of a page without disrupting what the user is doing."
 
-<-- this was a big deal when it first came out.t.
+This was a big deal when it first came out. Originally browsers were not able to send HTTP requests asynchronously - "each user action required that a complete new page be loaded from the server." Read some history here: [https://en.wikipedia.org/wiki/Ajax_(programming)](https://en.wikipedia.org/wiki/Ajax_(programming))
+
+Obviously `loadJson()` is a much simpler wrap of XMLHttpRequest. For our purposes loadJson will suffice, but I wanted you to see it.
+
+Read the following for more information: 
+
 
 
 | lower abstraction                                       |                          | higher abstraction                      |
@@ -17,13 +31,6 @@ XMLHttpRequest is at the root level of what P5.js's `loadJson()` function does. 
 | HTML canvas programming                                 | p5js's drawing functions | p5Play's use of the canvas              |
 
 
-Reading: 
-* http://worrydream.com/LadderOfAbstraction/ - comment on the board
-
-Browser Stuff
-* XMLHttpRequest - 
-* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
-* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
 
 p5play
 P5Play is a very accessible (simple) game development library built on p5.js.
