@@ -26,7 +26,7 @@ Read the following for more information:
 
 | lower abstraction                                       |                          | higher abstraction                      |
 |---------------------------------------------------------|--------------------------|-----------------------------------------|
-| more access to the base technology, maybe more flexible |                          | more specific uses, maybe easier to use |
+| _more access to the base technology, maybe more flexible_ |                          | _more specific uses, maybe easier to use_ |
 | XMLHttpRequest                                          | p5js's loadJson()        |                                         |
 | HTML createElement                                      | p5js's createElement()   |                                         |
 | HTML canvas programming                                 | p5js's drawing functions | p5Play's use of the canvas              |
