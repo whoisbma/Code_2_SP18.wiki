@@ -3,7 +3,7 @@ Reading:
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
 
-**Some review and other notes from this week: **
+**Some review and other notes from this week:**
 
 ### APIs
 
