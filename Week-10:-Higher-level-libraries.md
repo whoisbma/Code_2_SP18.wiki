@@ -35,19 +35,23 @@ By playing around with XMLHttpRequest vs. loadJson, we are playing with two slig
 | HTML createElement                                      | p5js's createElement()   |                                         |
 | HTML canvas programming                                 | p5js's drawing functions | p5Play's use of the canvas              |
 
+### p5play
 
+P5Play is a very accessible (i.e. simple) game development library built on p5.js, created by Paolo Pedercini AKA [Molleindustria](http://molleindustria.org/) at CMU, whose games we looked at in my Code 1 section.
 
-p5play
-P5Play is a very accessible (simple) game development library built on p5.js.
-* library http://p5play.molleindustria.org/
-* good guide to getting started by allison parrish https://creative-coding.decontextualize.com/making-games-with-p5-play/
-* documentation http://p5play.molleindustria.org/docs/index.html
+The main idea behind it is that it gives several useful constructs for simple 2D games - sprites, animations, collisions, groups, a camera, etc. They all are built on the p5.js use of the html canvas. Go through the following links:
 
-three.js
-* https://threejs.org/
-* https://threejs.org/examples/
-* https://threejs.org/docs/index.html#manual/introduction/Creating-a-scene
-* creator of three.js, webGL wizard https://mrdoob.com/ 
+* library: [http://p5play.molleindustria.org/](http://p5play.molleindustria.org/)
+* documentation: [http://p5play.molleindustria.org/docs/index.html](http://p5play.molleindustria.org/docs/index.html)
+* good guide to getting started by [Allison Parrish](http://www.decontextualize.com/), another artist/programmer you should know about: [https://creative-coding.decontextualize.com/making-games-with-p5-play/](https://creative-coding.decontextualize.com/making-games-with-p5-play/)
+
+### Three.js
+
+ThreeJS is an accessible wrap of WebGL, which allows browsers to talk directly to the graphics card to do more advanced graphics. It was created by [Mr. Doob](https://mrdoob.com/ ), WebGL wizard. If you're interested in this direction, its never too early to start looking. Obviously this doesn't use P5js as its drawing basis, but its worth seeing what the browser can do when you really push it.
+
+* Three JS and project showcase: [https://threejs.org/](https://threejs.org/)
+* Examples: [https://threejs.org/examples/](https://threejs.org/examples/)
+* Getting started with scenes: [https://threejs.org/docs/index.html#manual/introduction/Creating-a-scene](https://threejs.org/docs/index.html#manual/introduction/Creating-a-scene)
 
 Misc Graphics
 * GPU vs. CPU https://www.youtube.com/watch?v=-P28LKWTzrI
