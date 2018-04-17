@@ -1,6 +1,6 @@
 ### Reading:
  
-* http://worrydream.com/LadderOfAbstraction/ - comment on the board
+* http://worrydream.com/LadderOfAbstraction/ - comment on the board. Not strictly the same kind of abstraction I'm talking about below but a great read.
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
 
@@ -18,11 +18,15 @@ XMLHttpRequest is at the root level of what P5.js's `loadJson()` function does. 
 
 This was a big deal when it first came out. Originally browsers were not able to send HTTP requests asynchronously - "each user action required that a complete new page be loaded from the server." Read some history here: [https://en.wikipedia.org/wiki/Ajax_(programming)](https://en.wikipedia.org/wiki/Ajax_(programming))
 
-Obviously `loadJson()` is a much simpler wrap of XMLHttpRequest. For our purposes loadJson will suffice, but I wanted you to see it.
+Obviously `loadJson()` is a much simpler wrap of XMLHttpRequest. For our purposes loadJson will suffice, but I wanted you to see it. See the above links in reading for more information on it.
 
-Read the following for more information: 
+### Levels of Abstraction
 
+When abstraction is used in this context, it is taken to mean basically how far up from the physical level of the computer are you operating. Assembly language is an extremely low level of abstraction, as you can control the lower level operations of the CPU. C++ is a higher level of abstraction - it gives you direct memory access, but there are ideas like "Objects" that you can use to structure a program. Java is higher level than that, it is based on a virtual machine, and is reliant on object oriented architecture. Processing is a higher abstraction than Java - its built on top of Java but is  dedicated to giving you drawing functions to draw to a canvas that gets displayed on the screen. Each step up is built on top of lower level of abstraction technology.
 
+For most of you, most of your experience writing code so far has been about working within the bounds of a single level of abstraction - in the context of a single programming environment like Processing, or a higher level engine like Unity. P5.js is good at creating the illusion that we're operating in an enclosed environment, like Processing, but of course its contained within a stack of technologies that make up the web and the browser. Sometimes it makes sense to operate on one level only, but more likely for projects that involve the web you will have to start getting more comfortable with operating at multiple levels of abstraction. 
+
+By playing around with XMLHttpRequest vs. loadJson, we are playing with two slightly different levels of abstraction to achieve similar goals - one at the browser level, one slightly on top of that with a javascript library. And by adding on p5Play, we're going to work with a higher level of abstraction for drawing and behavior than just the p5js canvas. The goal is to understand what we're trying to do in terms of the different tools out there, and pick the best mix for the job.
 
 | lower abstraction                                       |                          | higher abstraction                      |
 |---------------------------------------------------------|--------------------------|-----------------------------------------|
