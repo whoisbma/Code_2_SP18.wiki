@@ -2,7 +2,9 @@
 
 * pick either p5play or three.js.
   * _(you should only pick three.js if you've used a game library before (like love2d, pico8) or are really comfortable with p5 at this point, or are really really interested in moving into more complex graphics in your work ASAP)_
-* 
+* use your web API work from the previous week (or another API) to create a scene using that framework.
+* see my example here: _soon_
+* code here: _soon_
 
 ## Reading:
  
@@ -61,9 +63,9 @@ ThreeJS is an accessible wrap of WebGL, which allows browsers to talk directly t
 
 ### Misc Graphics rabbit hole
 
-* GPU vs. CPU https://www.youtube.com/watch?v=-P28LKWTzrI
-* book of shaders http://thebookofshaders.com/
-* processing shader guide https://processing.org/tutorials/pshader/
-* shadertoy (black magic) https://www.shadertoy.com/
-* an old demoscene article showing some 4k demos - https://www.techradar.com/news/computing/10-of-the-coolest-demoscene-creations-715166 
+* [GPU vs. CPU](https://www.youtube.com/watch?v=-P28LKWTzrI)
+* [The Book of Shaders](http://thebookofshaders.com/)
+* [Processing Shader Guide](https://processing.org/tutorials/pshader/)
+* [Shadertoy showcase](https://www.shadertoy.com/) (black magic)
+* an old demoscene article showing some 4k demos - [https://www.techradar.com/news/computing/10-of-the-coolest-demoscene-creations-715166](https://www.techradar.com/news/computing/10-of-the-coolest-demoscene-creations-715166) 
 
