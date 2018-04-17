@@ -2,7 +2,8 @@
 
 * pick either p5play or three.js.
   * _(you should only pick three.js if you've used a game library before (like love2d, pico8) or are really comfortable with p5 at this point, or are really really interested in moving into more complex graphics in your work ASAP)_
-* use your web API work from the previous week (or another API) to create a scene using that framework.
+  * use your web API work from the previous week (or another API) to create a scene using that framework.
+  * use external data of your own to create a scene using that framework.
 * see my example here: _...soon..._
 * code here: _...soon..._
 
