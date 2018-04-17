@@ -1,4 +1,10 @@
-### Reading:
+## Homework 
+
+* pick either p5play or three.js.
+_(you should only pick three.js if you've used a game library before (like love2d, pico8) or are really comfortable with p5 at this point, or are really really interested in moving into more complex graphics in your work ASAP)_
+* 
+
+## Reading:
  
 * http://worrydream.com/LadderOfAbstraction/ - comment on the board. Not strictly the same kind of abstraction I'm talking about below but a great read.
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data
@@ -53,16 +59,11 @@ ThreeJS is an accessible wrap of WebGL, which allows browsers to talk directly t
 * Examples: [https://threejs.org/examples/](https://threejs.org/examples/)
 * Getting started with scenes: [https://threejs.org/docs/index.html#manual/introduction/Creating-a-scene](https://threejs.org/docs/index.html#manual/introduction/Creating-a-scene)
 
-Misc Graphics
+### Misc Graphics rabbit hole
+
 * GPU vs. CPU https://www.youtube.com/watch?v=-P28LKWTzrI
 * book of shaders http://thebookofshaders.com/
 * processing shader guide https://processing.org/tutorials/pshader/
 * shadertoy (black magic) https://www.shadertoy.com/
 * an old demoscene article showing some 4k demos - https://www.techradar.com/news/computing/10-of-the-coolest-demoscene-creations-715166 
 
-homework 
-* pick either p5play or three.js. 
-you should only pick three.js if you've used a game library before (like love2d, pico8) or are really comfortable with p5 at this point, or are really really interested in moving into more complex graphics ASAP.
-* 
-
-final research
